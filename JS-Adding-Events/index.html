@@ -1,0 +1,101 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .js-button {
+            width: 250px;
+            height: 250px;
+            background-color: bisque;
+            border: 2px white solid;
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .js-button:hover {
+            background-color: rgb(226, 185, 135);
+            color: aliceblue;
+        }
+
+        .js-button-plus{
+            width: 250px;
+            height: 250px;
+            background-color: rgb(15, 255, 135);
+            border: 2px white solid;
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .js-button-minus{
+            width: 250px;
+            height: 250px;
+            background-color: rgb(219, 48, 48);
+            border: 2px white solid;
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .js-button-plus:hover {
+            background-color: green;
+            color: aliceblue;
+        }
+
+        .js-button-minus:hover {
+            background-color: rgb(128, 0, 0);
+            color: aliceblue;
+        }
+
+        .container {
+            padding: 50px;
+        }
+
+        .container h2 {
+            margin-left: 20%;
+        }
+
+        .dark-theme {
+            background-color: rgb(37, 37, 37);
+        }
+
+        .theme-changer {
+            width: 550px;
+            height: 150px;
+            background-color: rgb(66, 63, 63);
+            border: 2px white solid;
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            transition: 0.3s ease;
+            margin-top: 50px;
+            margin-left: 20%;
+        }
+
+        .theme-changer:hover {
+            background-color: rgb(37, 37, 37);
+            color: aliceblue;
+        }
+        
+    </style>
+    <script src="JS/script.js" defer></script>
+</head>
+<body>
+    <h1 class="js-title">Hello this is first Title</h1>
+    <button class="js-button">CHANGE BUTTON</button>
+
+    <div class="container">
+        <h2>5</h2>
+        <button class="js-button-plus">+</button>
+        <button class="js-button-minus">-</button>
+
+    </div>
+
+    <button class="theme-changer">Change Theme</button>
+</body>
+</html>
